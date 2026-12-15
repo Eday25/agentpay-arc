@@ -1,0 +1,22 @@
+{
+  "name": "agentpay-arc",
+  "version": "0.1.0",
+  "description": "Agent-to-agent USDC escrow on Arc \u2014 autonomous agents hire, deliver, and settle in USDC",
+  "main": "index.js",
+  "directories": {
+    "test": "test"
+  },
+  "scripts": {
+    "compile": "node scripts/compile.mjs",
+    "test": "node test/local-test.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "ethers": "^6.17.0",
+    "ganache": "^7.9.2",
+    "solc": "^0.8.28"
+  },
+  "type": "module"
+}
