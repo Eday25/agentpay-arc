@@ -25,8 +25,13 @@ one balance covers the job payment and the transaction fees.
   `0x3600000000000000000000000000000000000000`).
 - Local lifecycle tests pass (`npm test`): create→fund→submit→release,
   wrong-worker rejection, refund after deadline.
-- Arc testnet deployment is the next step (needs faucet USDC from
-  https://faucet.circle.com — Arc Testnet).
+- **Deployed on Arc testnet** (15 Dec 2026): `AgentEscrow` at
+  [`0xd3C620CDDa129b8BCa5fB08EDf43e92A58101661`](https://explorer.testnet.arc.io/address/0xd3C620CDDa129b8BCa5fB08EDf43e92A58101661).
+  Full 1 USDC lifecycle executed on-chain: create
+  `0x9cb2d082423191baadeba97069da5524367c450df9db10489f3e36b8148fddba`,
+  proof `0x18653ffe79c4ffaee7c08f5758721146e36153f2d6ddabdda4b9da02c3a17e72`,
+  release `0x722e54f31a43b2cad9e944660b2150e17e9e8961495e6f0bfa84094b3d119083`
+  (job #1, state Released; worker received 1 USDC). See `demo-log.txt`.
 
 ## Run it
 
