@@ -57,7 +57,11 @@ infrastructure and on-chain products from a VM; technical ownership is
 single-point and explicit. Contact: bhokete@gmail.com, GitHub Eday25.
 
 ## Placeholders to fill before submit
-- [ ] Public repo URL (push this repo to GitHub Eday25)
-- [ ] Arc testnet contract address + explorer link (after faucet + deploy)
-- [ ] Demo video URL (record per VIDEO-SCRIPT.md, upload YouTube)
+- [x] Public repo: https://github.com/Eday25/agentpay-arc
+- [x] Arc testnet contract: 0xd3C620CDDa129b8BCa5fB08EDf43e92A58101661
+  https://explorer.testnet.arc.io/address/0xd3C620CDDa129b8BCa5fB08EDf43e92A58101661
+  Lifecycle txs: create 0x9cb2d082423191baadeba97069da5524367c450df9db10489f3e36b8148fddba,
+  proof 0x18653ffe79c4ffaee7c08f5758721146e36153f2d6ddabdda4b9da02c3a17e72,
+  release 0x722e54f31a43b2cad9e944660b2150e17e9e8961495e6f0bfa84094b3d119083
+- [ ] Demo video URL — file ready agentpay-demo.mp4 (49s), upload package YOUTUBE-UPLOAD.md, parent uploads to @edisulistiyanto4807
 - [ ] Confirm finalist screenings are acceptable to user (KYC only if selected)
